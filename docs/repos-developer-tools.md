@@ -38,18 +38,11 @@ Templates, tools, and resources to accelerate development on Etherisc.
 |------------|-------------|
 | [ai-command-auditor](https://github.com/etherisc/ai-command-auditor) | Scripts to guide AI coding agents |
 
-## Community & Governance
-
-| Repository | Description |
-|------------|-------------|
-| [ideas-and-proposals](https://github.com/etherisc/ideas-and-proposals) | Collection of ideas and proposals for the Etherisc ecosystem |
-| [DIPs](https://github.com/etherisc/DIPs) | Devcon Improvement Proposals |
-| [chainlink-and-etherisc-grants](https://github.com/etherisc/chainlink-and-etherisc-grants) | Chainlink & Etherisc Joint Grant Program |
-
 ## Other Utilities
 
 | Repository | Description |
 |------------|-------------|
+| [DIPs](https://github.com/etherisc/DIPs) | Devcon Improvement Proposals |
 | [1password-teams-open-source](https://github.com/etherisc/1password-teams-open-source) | 1Password Teams membership for open source projects |
 | [open-source-secure-element](https://github.com/etherisc/open-source-secure-element) | Open source secure element |
 
@@ -61,5 +54,3 @@ Templates, tools, and resources to accelerate development on Etherisc.
 2. **Learn the contracts** — Explore [boilerplate-contracts](https://github.com/etherisc/boilerplate-contracts) for GIF patterns
 3. **Read the docs** — Visit [docs.etherisc.com](https://docs.etherisc.com)
 4. **Join the community** — Connect on [Discord](https://discord.gg/etherisc)
-5. **Submit proposals** — Share ideas in [ideas-and-proposals](https://github.com/etherisc/ideas-and-proposals)
-

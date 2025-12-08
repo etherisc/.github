@@ -1,9 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/etherisc/.github/main/assets/etherisc-logo-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/etherisc/.github/main/assets/etherisc-logo-light.svg">
-  <img alt="Etherisc Logo" src="https://raw.githubusercontent.com/etherisc/.github/main/assets/etherisc-logo-light.svg" width="300">
-</picture>
-
 # Etherisc - Make Insurance Fair and Accessible
 
 **Etherisc** is building decentralized insurance infrastructure using blockchain technology. Our mission is to make insurance more accessible, fair, and transparent for everyone—from smallholder farmers in Kenya to crypto investors worldwide.
@@ -124,12 +118,7 @@ We welcome contributions from the community! Here's how to get started:
 
 1. **Explore** — Browse our repositories and documentation
 2. **Connect** — Join our [Discord](https://discord.gg/etherisc) to discuss ideas
-3. **Build** — Check out our [ideas and proposals](https://github.com/etherisc/ideas-and-proposals)
-4. **Contribute** — Submit PRs to any of our open-source repositories
-
-### Grant Programs
-
-- [Chainlink & Etherisc Joint Grants](https://github.com/etherisc/chainlink-and-etherisc-grants) — Build parametric insurance products
+3. **Contribute** — Submit PRs to any of our open-source repositories
 
 ---
 
